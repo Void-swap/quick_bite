@@ -1,17 +1,10 @@
-# quick_bite
+# QuickBite solves a real-world friction: time vs health.
+Instead of browsing at vending machines, users pre-select items via smart filters and unlock them instantly using QR.
 
-A new Flutter project.
+The product is intentionally constrained to 3 features to reduce cognitive load:
 
-## Getting Started
+Instant reservation (skip waiting)
+Smart dietary filtering (reduce decision fatigue)
+Weekly health scoring (behavior feedback loop)
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# quick_bite" 
+This creates a tight, high-speed loop: discover → commit → improve.
