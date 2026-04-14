@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Item Detail - QuickBite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eeeeee",
+                    "inverse-surface": "#2f3131",
+                    "outline-variant": "#c6c6c6",
+                    "surface-bright": "#f9f9f9",
+                    "secondary": "#006e2f",
+                    "primary-fixed": "#5e5e5e",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadada",
+                    "on-primary-fixed": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#006e2f",
+                    "secondary-fixed": "#4ae176",
+                    "on-tertiary": "#6bff8f",
+                    "surface-tint": "#5e5e5e",
+                    "on-primary-container": "#ffffff",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "on-surface-variant": "#474747",
+                    "surface": "#f9f9f9",
+                    "primary-container": "#3b3b3b",
+                    "tertiary-container": "#00873b",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "on-tertiary-fixed": "#ffffff",
+                    "background": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f3f3f4",
+                    "tertiary": "#00461b",
+                    "primary": "#000000",
+                    "on-background": "#1a1c1c",
+                    "on-secondary-container": "#002109",
+                    "on-secondary-fixed-variant": "#00461b",
+                    "tertiary-fixed-dim": "#005321",
+                    "on-primary": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#6bff8f",
+                    "on-secondary-fixed": "#002109",
+                    "inverse-primary": "#c6c6c6",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1a1c1c",
+                    "outline": "#777777",
+                    "on-error-container": "#410002",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-on-surface": "#f0f1f1",
+                    "primary-fixed-dim": "#474747",
+                    "secondary-container": "#5bf083",
+                    "secondary-fixed-dim": "#21c45d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="text-2xl font-bold tracking-tighter uppercase text-black dark:text-white font-['Space_Grotesk'] tracking-tight">
+            QuickBite
+        </div>
+<div class="flex items-center gap-4">
+<button class="text-neutral-500 dark:text-neutral-400 hover:opacity-70 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="text-neutral-500 dark:text-neutral-400 hover:opacity-70 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</nav>
+<main class="pt-16 pb-24 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="relative w-full aspect-square md:aspect-[21/9] bg-surface-container overflow-hidden group">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-700" data-alt="Close-up of a premium high-protein energy bar with dark chocolate coating and crushed almonds on a minimalist light grey background with sharp shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfKwjMjyuprV3o2JANcChvwUThokfneBWUdoY-aNASxDiu3ThhPb4UZndMQ5caNhA9xo58xrx5crNmrQ-QQrk6PI_DPNGoYCvgOrvMhcXevStpxr_Z6slyyM2RRkeagumBBOhM7bkOUGPaJyBLkEFQDtt_tkZ7s6udXp6jKSNWT4WmKTCFIGauv-_m2uPr5i4Qz7LJ-V9M4cC51nkjQrCvFR4WO9rK4r2ZVAh2lh3KD0HWHI1b3E2HBu8NTaZU-OQGc8MTeg47I5rm"/>
+<div class="absolute bottom-0 left-0 p-8 md:p-16 w-full bg-gradient-to-t from-black/60 to-transparent">
+<div class="flex flex-wrap items-end justify-between gap-4">
+<div>
+<div class="inline-flex bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase mb-4">
+                            High Protein
+                        </div>
+<h1 class="text-4xl md:text-7xl font-bold text-white tracking-tighter leading-none mb-2">
+                            MINT OBSIDIAN <br/>FUEL BAR
+                        </h1>
+</div>
+<div class="text-white text-right">
+<p class="text-[10px] uppercase tracking-[0.2em] opacity-80 mb-1">Price</p>
+<p class="text-3xl md:text-5xl font-bold tracking-tighter">$4.50</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Content Grid -->
+<div class="px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-12">
+<!-- Description Column -->
+<div class="md:col-span-7 space-y-8">
+<div class="space-y-4">
+<h2 class="text-2xl font-bold tracking-tight text-primary">DESCRIPTION</h2>
+<p class="text-on-surface-variant leading-relaxed text-lg font-light">
+                        Engineered for elite performance. The Mint Obsidian Fuel Bar combines organic dark chocolate with a refreshing hint of botanical mint. Designed to provide sustained cognitive energy without the glucose spike. Cold-pressed, never baked, preserving the integrity of every raw nutrient.
+                    </p>
+</div>
+<!-- Nutritional Grid (Bento Style) -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="bg-surface-container-lowest p-6 flex flex-col justify-between aspect-square border-none shadow-none">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Energy</span>
+<div class="mt-auto">
+<span class="text-3xl font-bold block leading-none">240</span>
+<span class="text-[10px] text-on-surface-variant font-medium">KCAL</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 flex flex-col justify-between aspect-square border-none shadow-none">
+<span class="text-[10px] font-bold uppercase tracking-widest text-secondary">Protein</span>
+<div class="mt-auto">
+<span class="text-3xl font-bold block leading-none text-secondary">22g</span>
+<span class="text-[10px] text-on-surface-variant font-medium">BCAA RICH</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 flex flex-col justify-between aspect-square border-none shadow-none">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Carbs</span>
+<div class="mt-auto">
+<span class="text-3xl font-bold block leading-none">14g</span>
+<span class="text-[10px] text-on-surface-variant font-medium">LOW GI</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 flex flex-col justify-between aspect-square border-none shadow-none">
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Fats</span>
+<div class="mt-auto">
+<span class="text-3xl font-bold block leading-none">8g</span>
+<span class="text-[10px] text-on-surface-variant font-medium">KETO FRIENDLY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Column -->
+<div class="md:col-span-5 space-y-8">
+<div class="bg-surface-container-low p-8 relative overflow-hidden">
+<div class="relative z-10 space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">inventory_2</span>
+<span class="text-sm font-bold tracking-tight uppercase">In Stock (Aisle 4)</span>
+</div>
+<div class="space-y-4">
+<button class="w-full bg-primary text-on-primary py-6 font-bold tracking-widest uppercase hover:bg-primary/90 transition-all active:scale-95">
+                                Reserve Now
+                            </button>
+<div class="flex gap-3 items-start bg-white/50 p-4">
+<span class="material-symbols-outlined text-error text-xl">info</span>
+<div>
+<p class="text-xs font-bold text-error uppercase tracking-wider leading-none mb-1">Warning</p>
+<p class="text-[11px] text-on-surface-variant leading-snug">Reservation expires in 10 minutes. Item will be released if not collected from the vending terminal.</p>
+</div>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/20">
+<h3 class="text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant mb-4">Ingredients</h3>
+<p class="text-[11px] text-on-surface-variant leading-relaxed">
+                                Whey Protein Isolate, Organic Almond Butter, Dark Chocolate (Cocoa Mass, Cane Sugar), Chicory Root Fiber, Pea Protein, Peppermint Oil, Sea Salt.
+                            </p>
+</div>
+</div>
+<!-- Texture Decor -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-secondary/5 rounded-full blur-3xl"></div>
+</div>
+<!-- Secondary Actions -->
+<div class="flex flex-col gap-3">
+<button class="flex items-center justify-between px-6 py-4 bg-surface-container-lowest hover:bg-surface-container transition-colors group">
+<span class="text-sm font-medium">Compare with similar items</span>
+<span class="material-symbols-outlined text-on-surface-variant group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="flex items-center justify-between px-6 py-4 bg-surface-container-lowest hover:bg-surface-container transition-colors group">
+<span class="text-sm font-medium">Share nutritional facts</span>
+<span class="material-symbols-outlined text-on-surface-variant">share</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Live Vending Progress Placeholder (System Context) -->
+<div class="fixed top-16 left-0 w-full h-1 bg-surface-container-highest z-40">
+<div class="h-full bg-primary w-1/3"></div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Matching JSON Spec) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-xl flex justify-around items-center h-20 px-4 w-full shadow-[0_-10px_40px_rgba(0,0,0,0.04)] pb-safe">
+<a class="flex flex-col items-center justify-center text-emerald-600 dark:text-emerald-400 bg-emerald-50/50 dark:bg-emerald-900/20 rounded-full px-6 py-2 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] uppercase font-bold tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-500 px-6 py-2 hover:text-black dark:hover:text-white transition-colors transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-['Inter'] text-[10px] uppercase font-bold tracking-widest mt-1">Dashboard</span>
+</a>
+</nav>
+</body></html>

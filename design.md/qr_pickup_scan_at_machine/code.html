@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eeeeee",
+                    "inverse-surface": "#2f3131",
+                    "outline-variant": "#c6c6c6",
+                    "surface-bright": "#f9f9f9",
+                    "secondary": "#006e2f",
+                    "primary-fixed": "#5e5e5e",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadada",
+                    "on-primary-fixed": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#006e2f",
+                    "secondary-fixed": "#4ae176",
+                    "on-tertiary": "#6bff8f",
+                    "surface-tint": "#5e5e5e",
+                    "on-primary-container": "#ffffff",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "on-surface-variant": "#474747",
+                    "surface": "#f9f9f9",
+                    "primary-container": "#3b3b3b",
+                    "tertiary-container": "#00873b",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "on-tertiary-fixed": "#ffffff",
+                    "background": "#f9f9f9",
+                    "on-background": "#1a1c1c",
+                    "on-secondary-container": "#002109",
+                    "on-secondary-fixed-variant": "#00461b",
+                    "tertiary-fixed-dim": "#005321",
+                    "on-primary": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#6bff8f",
+                    "on-secondary-fixed": "#002109",
+                    "inverse-primary": "#c6c6c6",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1a1c1c",
+                    "outline": "#777777",
+                    "on-error-container": "#410002",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-on-surface": "#f0f1f1",
+                    "primary-fixed-dim": "#474747",
+                    "secondary-container": "#5bf083",
+                    "secondary-fixed-dim": "#21c45d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col items-center">
+<!-- TopNavBar (Shared Component) -->
+<nav class="bg-white/80 dark:bg-black/80 backdrop-blur-xl fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full">
+<div class="font-['Space_Grotesk'] tracking-tight text-2xl font-bold tracking-tighter uppercase text-black dark:text-white">
+            QuickBite
+        </div>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-70 transition-opacity active:scale-95 transition-transform text-neutral-500 dark:text-neutral-400">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-md flex-grow pt-24 pb-12 px-6 flex flex-col items-center justify-center space-y-8">
+<!-- Header Section -->
+<div class="w-full text-center space-y-2">
+<span class="text-secondary font-bold tracking-widest text-[10px] uppercase px-3 py-1 bg-secondary/10 rounded-full">Reservation Active</span>
+<h1 class="text-4xl font-bold tracking-tight text-primary pt-2">Scan to Unlock</h1>
+<p class="text-on-surface-variant font-medium">Protein Power Bar (Double Choc)</p>
+</div>
+<!-- Hero QR Section (Organic Brutalism Aesthetic) -->
+<div class="relative w-full aspect-square bg-surface-container-lowest flex items-center justify-center p-8 shadow-[0_20px_40px_rgba(0,0,0,0.06)] overflow-hidden">
+<!-- Asymmetric accent background -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-secondary-fixed/20 blur-3xl rounded-full"></div>
+<div class="absolute -bottom-12 -left-12 w-32 h-32 bg-primary/5 blur-3xl rounded-full"></div>
+<!-- QR Code Placeholder -->
+<div class="relative z-10 w-full h-full bg-white border-8 border-primary p-4">
+<img alt="Pickup QR Code" class="w-full h-full object-contain grayscale" data-alt="large bold black and white QR code for digital snack pickup verification" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaA1dIe3kkxXyQUqkjX_JqKmUQ_Fn1xEnYMv0Qs_YdHcTwoGhy0IszHBOWxOGNzW9xJSRehBVi_eYWrPXIodI_gEa-Xn5I0uabYeA33GttH2cnydmJJIpzJgKuMQlQGb5DKkb88uupBNJquKV7MlMXrwbj68HWfISBouDjlubPNMryJfArNvO8sj1kOvAqaz6wbgZikhluP7fxGOvRU7OjYdI_Oi6jzUiRjMnZj1ualXt8xmAlaK25Gc6-n_pqJg12qX9sOww0cF6h"/>
+</div>
+</div>
+<!-- Timer & Instructions Bento-ish Layout -->
+<div class="w-full grid grid-cols-1 gap-4">
+<!-- Instruction Box -->
+<div class="bg-surface-container-low p-6 flex items-start space-x-4">
+<div class="bg-primary text-on-primary w-10 h-10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="qr_code_scanner">qr_code_scanner</span>
+</div>
+<p class="text-on-surface text-sm leading-relaxed font-medium">
+                    Scan this at the machine to unlock your snack. The dispenser will activate immediately upon verification.
+                </p>
+</div>
+<!-- Countdown Timer Box -->
+<div class="bg-surface-container-lowest p-6 flex flex-col items-center justify-center border-t-4 border-secondary shadow-sm">
+<span class="text-on-surface-variant text-[10px] uppercase font-bold tracking-[0.2em] mb-2">Time Remaining</span>
+<div class="flex items-baseline space-x-1">
+<span class="text-5xl font-headline font-bold text-primary tracking-tighter">08:45</span>
+<span class="text-secondary font-bold text-sm">MIN</span>
+</div>
+<div class="w-full bg-surface-container-highest h-1 mt-4 relative overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-secondary w-[87%] transition-all duration-1000"></div>
+</div>
+</div>
+</div>
+<!-- Secondary Action -->
+<button class="w-full text-on-surface-variant font-label text-[11px] uppercase tracking-widest py-4 hover:text-primary transition-colors">
+            Cancel Reservation
+        </button>
+</main>
+<!-- Success Live Status (Floating Overlay) -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 w-[90%] max-w-sm bg-white/40 backdrop-blur-xl border border-white/20 p-4 shadow-xl z-40 hidden md:flex items-center space-x-4">
+<div class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-wider font-bold text-secondary">Nearest Machine</p>
+<p class="text-xs font-medium text-primary">Station 4 • Lobby Level</p>
+</div>
+</div>
+<!-- BottomNavBar (Shared Component - Hidden on focused tasks as per instructions, but placeholder logic if required) -->
+<!-- SUPPRESSED for focused pickup task -->
+<!-- Mobile Navigation Shell (BottomNavBar) -->
+<nav class="md:hidden bg-white/80 backdrop-blur-xl fixed bottom-0 w-full z-50 pb-safe flex justify-around items-center h-20 px-4 w-full shadow-[0_-10px_40px_rgba(0,0,0,0.04)]">
+<div class="flex flex-col items-center justify-center text-neutral-400 px-6 py-2 hover:text-black transition-colors active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-['Inter'] text-[10px] uppercase font-bold tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-emerald-600 bg-emerald-50/50 rounded-full px-6 py-2 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[10px] uppercase font-bold tracking-widest mt-1">Dashboard</span>
+</div>
+</nav>
+</body></html>

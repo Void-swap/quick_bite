@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>QuickBite | Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#eeeeee",
+                    "inverse-surface": "#2f3131",
+                    "outline-variant": "#c6c6c6",
+                    "surface-bright": "#f9f9f9",
+                    "secondary": "#006e2f",
+                    "primary-fixed": "#5e5e5e",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadada",
+                    "on-primary-fixed": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#ffffff",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#006e2f",
+                    "secondary-fixed": "#4ae176",
+                    "on-tertiary": "#6bff8f",
+                    "surface-tint": "#5e5e5e",
+                    "on-primary-container": "#ffffff",
+                    "on-primary-fixed-variant": "#e2e2e2",
+                    "on-surface-variant": "#474747",
+                    "surface": "#f9f9f9",
+                    "primary-container": "#3b3b3b",
+                    "tertiary-container": "#00873b",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "on-tertiary-fixed": "#ffffff",
+                    "background": "#f9f9f9",
+                    "on-background": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#f3f3f4",
+                    "tertiary": "#00461b",
+                    "primary": "#000000",
+                    "on-background": "#1a1c1c",
+                    "on-secondary-container": "#002109",
+                    "on-secondary-fixed-variant": "#00461b",
+                    "tertiary-fixed-dim": "#005321",
+                    "on-primary": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#6bff8f",
+                    "on-secondary-fixed": "#002109",
+                    "inverse-primary": "#c6c6c6",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#1a1c1c",
+                    "outline": "#777777",
+                    "on-error-container": "#410002",
+                    "surface-container-highest": "#e2e2e2",
+                    "inverse-on-surface": "#f0f1f1",
+                    "primary-fixed-dim": "#474747",
+                    "secondary-container": "#5bf083",
+                    "secondary-fixed-dim": "#21c45d"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Space Grotesk"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+        .hero-bleed { width: 140%; margin-left: -20%; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col overflow-x-hidden">
+<!-- TopNavBar Suppressed for Onboarding as per Semantic Shell Mandate -->
+<main class="flex-grow flex flex-col relative pt-12 pb-24 px-8 md:px-24">
+<!-- Identity Branding -->
+<div class="mb-12 flex items-center gap-2">
+<span class="text-2xl font-bold tracking-tighter uppercase text-primary">QuickBite</span>
+<div class="h-1 w-8 bg-secondary"></div>
+</div>
+<!-- Asymmetric Editorial Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Text Content -->
+<div class="md:col-span-7 z-10">
+<div class="mb-4">
+<span class="inline-block py-1 px-3 bg-secondary-fixed text-on-secondary-fixed rounded-full text-[10px] font-bold uppercase tracking-widest">Premium Vending</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-bold leading-[0.9] tracking-tighter mb-8 text-primary uppercase">
+                    Your Smart <br/>
+<span class="text-secondary">Snack</span> <br/>
+                    Companion
+                </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-md leading-relaxed font-body mb-10">
+                    Pre-order healthy snacks and pick them up at any smart vending machine in seconds.
+                </p>
+<!-- Primary Action -->
+<div class="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
+<button class="bg-primary text-on-primary px-10 py-5 text-sm font-bold uppercase tracking-widest active:scale-95 transition-transform">
+                        Get Started
+                    </button>
+<button class="px-6 py-5 text-sm font-bold uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2">
+                        How it works
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Hero Image Layer - Organic Brutalism Bleed -->
+<div class="md:col-span-5 relative mt-12 md:mt-0">
+<div class="relative w-full aspect-[3/4] md:aspect-square">
+<!-- Geometric Background Element -->
+<div class="absolute -top-10 -right-20 w-64 h-64 bg-surface-container rounded-full blur-3xl opacity-50 -z-10"></div>
+<!-- Main Hero Image -->
+<img alt="A high-end artisan organic energy bar unwrapped on a dark marble surface" class="w-full h-full object-cover grayscale brightness-110 shadow-[40px_40px_0px_0px_rgba(0,110,47,0.1)] rounded-sm" data-alt="Close-up hero shot of a premium organic protein bar with visible nuts and seeds on a minimalist textured surface with dramatic studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeSAS9sYKrhgRXTwunwxmbjDOwJ7JGdmAr1Di1lSjQ1-nos1OA1rfCG-LsKWNKoto11lzY-GgW3d5THB7FRBeTa-LgVjonGb5ESRmETiDsNfqLGMRHMb3hYFthBVfKmkXv5h0Ov4HNXboZcti72zZs3NMQEeE-0wFia7qdDyc1v_DfFExD1fhZAFxzWoyCyEKJiQYroCG0IMwmlebAKkHAil-fRsHIlWhHKuOm5UnD368YP-7vA_U8GMlyoBOUxzNDVEAv94ntJLx8"/>
+<!-- Floating Nutritional Chip -->
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 shadow-xl max-w-[200px]">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="text-[10px] font-black uppercase tracking-tighter">Certified Organic</span>
+</div>
+<p class="text-[12px] text-on-surface-variant font-medium leading-tight">
+                            High-fidelity ingredients for peak performance.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Information / Feature Teasers -->
+<div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-12 border-t border-outline-variant/10 pt-12">
+<div class="flex flex-col gap-4">
+<span class="text-secondary font-bold text-sm tracking-widest uppercase">01. Locate</span>
+<p class="text-sm text-on-surface-variant font-medium">Find the nearest QuickBite station in your building or transit hub instantly.</p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-secondary font-bold text-sm tracking-widest uppercase">02. Reserve</span>
+<p class="text-sm text-on-surface-variant font-medium">Secure your favorite healthy snack before you even arrive at the machine.</p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-secondary font-bold text-sm tracking-widest uppercase">03. Grab</span>
+<p class="text-sm text-on-surface-variant font-medium">Scan your unique QR code and the machine dispenses your order in 3 seconds.</p>
+</div>
+</div>
+</main>
+<!-- Footer Stats / Subtle Overlay -->
+<footer class="fixed bottom-0 w-full px-8 py-6 flex justify-between items-center bg-white/5 backdrop-blur-sm pointer-events-none">
+<div class="text-[10px] text-on-surface-variant font-bold uppercase tracking-[0.3em] opacity-40">
+            Available in 400+ Locations
+        </div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-lg opacity-20">shield</span>
+<span class="material-symbols-outlined text-lg opacity-20">contactless</span>
+</div>
+</footer>
+<!-- BottomNavBar Suppressed for Onboarding as per Semantic Shell Mandate -->
+</body></html>
